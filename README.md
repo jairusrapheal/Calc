@@ -163,7 +163,8 @@ button {
 ```
 
 ## OUTPUT:
-![alt text](<Screenshot (15).png>)
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-12 at 12 22 25 AM" src="https://github.com/user-attachments/assets/ef740067-3417-40ff-8cea-16c77b849851" />
+
 server side:
 
 ![alt text](<Screenshot (16).png>)
