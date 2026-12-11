@@ -127,6 +127,39 @@ Publish the website in Localhost.
     </body>
 </html>
 
+calculator.css
+body {
+    font-family: Arial;
+    background-color: lightgray;
+}
+.container {
+    width: 250px;
+    margin: 100px auto;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid black;
+}
+
+#display {
+    width: 95%;
+    height: 40px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    text-align: right;
+}
+
+.parent {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+button {
+    width: 55px;
+    height: 40px;
+    font-size: 18px;
+    cursor: pointer;
+}
 ```
 
 ## OUTPUT:
