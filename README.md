@@ -118,12 +118,6 @@ Publish the website in Localhost.
                 <br><br>
             </div>
         </div>
-
-        <footer>
-             &copy; JAIRUS RAPHEAL (26011256)
-        </footer>
-
-
     </body>
 </html>
 
